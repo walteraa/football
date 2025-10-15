@@ -1,0 +1,10 @@
+Django==4.2
+celery==5.3.4
+redis==5.0.4
+requests
+beautifulsoup4
+moviepy
+gtts
+boto3
+ollama
+
